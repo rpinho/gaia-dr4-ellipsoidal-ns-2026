@@ -1,5 +1,7 @@
 # Gaia DR4 × TESS Bright Non-Eclipsing Ellipsoidal Neutron-Star Candidates (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25243224.svg)](https://doi.org/10.5281/zenodo.25243224)
+
 **Status:** Independently checked candidates (`CLEAN_ROOM` referee verdict: `VERDICT: ACCEPT`; spectroscopic SB2 follow-up required for confirmation).
 
 This repository contains the reproducible code, vetted data tables, diagnostic figures, full technical report ([REPORT.md](REPORT.md)), and independent blind referee audit ([REFEREE.md](REFEREE.md)) for two bright ($G \approx 11.5\,\mathrm{mag}$) non-eclipsing ellipsoidal variable stars with newly released Gaia DR4 single-lined spectroscopic (`SB1`) orbits and dark compact-companion mass functions ($f(M) = 0.296\text{--}0.328\,M_\odot$), both independently phase-locked to NASA TESS multi-sector photometry across 5–6 years.
@@ -41,6 +43,10 @@ python -m src.verify_simbad_phaselock
 python -m src.multisector_and_sed
 python -m src.plot_diagnostics
 ```
+
+## Citation
+
+> Pinho, R. (2026). *Two Bright (G = 11.5) Gaia DR4 × TESS Non-Eclipsing Ellipsoidal Dark Compact-Companion Candidates (TIC 435074133 and TIC 100518083)* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25243224 (Concept DOI: https://doi.org/10.5281/zenodo.25243223)
 
 ## AI-Assistance Disclosure
 
